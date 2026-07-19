@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZOO WEBPAGE</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: bisque;
+            text-align: center;
+            color: #222222;
+        }
+    
+        h1 {
+            color: rgb(157, 124, 228);
+        }
+    
+        #zoo {
+            width: 420px;
+            border: 3px solid darkgreen;
+            border-radius: 12px;
+            background-color: white;
+            margin: 20px auto;
+            padding: 15px;
+        }
+    
+        zone {
+            border: 2px solid salmon;
+            border-color: 8px;
+            margin: 10PX;
+            padding: 12px;
+            background-color: #f0fff0;
+            text-align: left;
+        }
+    
+        .animal {
+            font-weight: bold;
+            color: darkkhaki;
+        }
+    
+        button {
+            background-color: darkgreen;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            padding: 10px 22px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    
+        #output {
+            width: 420px;
+            border: 2px dashed darkgreen;
+            border-radius: 10px;
+            background-color: #ffffff;
+            margin: 20px auto;
+            padding: 12px;
+            text-align: left;
+        }
+
+        b {
+            color: rgb(215, 92, 131);
+        }
+    </style>
+</head>
+<body>
+    <h1>MY SCHOOL ZOO MANAGER</h1>
+    <p>Using JS,nodeS and DOM to make a zoo webpage</p>
+
+    <div id="zoo"></div>
+    <div class="zone1">
+        <h2>Lion</h2>
+        <p id="lion"><b>Zone1</b></p>
+    </div>
+
+    <div id="zoo"></div>
+    <div class="zone2">
+        <h2>panda</h2>
+        <p id="panda"><b>Zone2</b></p>
+    </div>
+
+    <div id="zoo"></div>
+    <div class="zone3">
+        <h2>elephant</h2>
+        <p id="elephant"><b>Zone3</b></p>
+    </div>
+
+    <div id="output">Zoo information will appear here</div>
+<button onclick="showQuotes()"> About the animals </button>
+
+<script>
+    function showQuotes() {
+        document.getElementById("output").innerHTML = "Lion: There are total 5 lions in the zoo. <br><br> " +  "Panda: We have planted plenty of bamboon trees for the pandas. <br><br>" + "Elephant: There is a small pond where all the elephants take shower and drink water." ;
+    }
+</script>
+</body>
+</html>
